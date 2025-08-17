@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artful Life By Radhika</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+<header>
+  <div class="logo-container">
+    <img src="logo.jpeg" alt="Radhika's Arts Logo" class="logo">
+    <div class="title">
+      <h1>✨ Artful Life By Radhika ✨</h1>
+      <p class="tagline">Handmade Portraits in Color & Pencil Sketch</p>
+    </div>
+  </div>
+
+  <!-- Right side: contact buttons + order button -->
+  <div class="header-right">
+    <span class="contact-text">Contact me on:</span>
+    <a href="https://wa.me/919876543210" target="_blank" class="contact-btn">WhatsApp</a>
+    <a href="https://www.instagram.com/yourprofile" target="_blank" class="contact-btn">Instagram</a>
+    <button id="orderyours" class="header-order-btn">🖌️ Order Your Portrait</button>
+  </div>
+</header>
+
+
+
+
+  <!-- Intro / Hero Line -->
+  <section id="intro">
+    <p class="intro-text">
+      Every memory deserves a personal touch 🎨.  
+      I create <b>custom portraits</b> that capture emotions in timeless artworks.  
+      Perfect for gifts, home décor, and special occasions ❤️.
+    </p>
+  </section>
+
+  <!-- Gallery -->
+<section id="gallery">
+  <h2 class="subtitle">✦ Recent Creations ✦</h2>
+  <div class="gallery-wrapper">
+    <button class="arrow left-arrow">&#10094;</button>
+    <div class="art-grid">
+      <img src="art1.jpg" alt="Art 1">
+      <img src="art2.jpg" alt="Art 2">
+      <img src="art3.jpg" alt="Art 3">
+      <img src="art4.jpg" alt="Art 4">
+      <img src="art5.jpg" alt="Art 5">
+      <img src="art6.jpg" alt="Art 6">
+      <img src="art7.jpg" alt="Art 7">
+      <!-- Add more images here -->
+    </div>
+    <button class="arrow right-arrow">&#10095;</button>
+  </div>
+</section>
+
+  <!-- Trust / Social Proof -->
+  <section id="reviews">
+    <h2 class="subtitle">💬 What People Say</h2>
+    <p class="review">“The portrait was beyond my expectations. It made the perfect Birthday gift!” – A Happy Client</p>
+    <p class="review">“Best thing you could gift someone..” – A Happy Client</p>
+  </section>
+
+  <!-- Order Button -->
+  <section id="order">
+    <button id="orderNowBtn" class="order-btn">🖌️ Order Your Portrait</button>
+  </section>
+
+  <!-- Order Form (hidden initially) -->
+  <section id="orderForm" style="display:none;">
+    <h2 class="form-title">🎨 Place Your Custom Order</h2>
+    <p class="form-note">Please share your details. For portraits, upload a clear HD picture 📸.</p>
+    <form id="artOrderForm" class="order-form">
+      
+      <label>🖼️ Paper Size:</label>
+      <select name="size" required>
+        <option value="" disabled selected>Select size</option>
+        <option>A4</option>
+        <option>A3</option>
+        <option>Custom</option>
+      </select>
+
+      <label>📸 Upload Your Picture:</label>
+      <input type="file" name="picture" accept="image/*" required>
+
+      <label>🏡 Delivery Address:</label>
+      <textarea name="address" required placeholder="Enter full address"></textarea>
+
+      <label>📱 Your Phone Number:</label>
+      <input type="tel" name="phone" required placeholder="+91 98765 43210">
+
+      <button type="submit" class="submit-btn">✨ Submit Order</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
