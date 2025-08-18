@@ -101,8 +101,9 @@ form {
 /* Order Now button */
 .order-btn {
   background: linear-gradient(135deg, #ff9966, #ff5e62);
+  margin-top: -15px;
   border: none;
-  padding: 12px 24px;
+  padding: 10px 22px;
   font-size: 1.2rem;
   color: white;
   border-radius: 50px;
@@ -342,4 +343,85 @@ header {
 
 .right-arrow {
   right: 0;
+}
+
+
+/* ------------------------------
+   🌐 Responsive Design
+------------------------------ */
+
+/* Tablets (≤ 768px) */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .title h1 {
+    font-size: 1.6rem;
+  }
+
+  .title .tagline {
+    font-size: 0.9rem;
+  }
+
+  .header-right {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .art-grid img {
+    width: 180px; /* smaller for tablets */
+  }
+}
+
+/* Mobile phones (≤ 480px) */
+@media (max-width: 480px) {
+  header {
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .logo {
+    height: 50px;
+    width: 50px;
+  }
+
+  .title h1 {
+    font-size: 1.3rem;
+  }
+
+  .title .tagline {
+    font-size: 0.8rem;
+  }
+
+  .header-right {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .contact-btn, 
+  .header-order-btn {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+  }
+
+  .art-grid {
+    padding: 10px; /* remove big side padding */
+  }
+
+  .art-grid img {
+    width: 140px; /* smaller for phones */
+  }
+
+  .arrow {
+    font-size: 1.5rem;
+    padding: 3px 6px;
+  }
+
+  form {
+    width: 90%;
+  }
 }
